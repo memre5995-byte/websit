@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern araba alım-satım platformu - Güvenli ve hızlı araç ticareti">
+    <title>ArabaMarket - Güvenli Araç Alım Satım Platformu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">ArabaMarket</div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Anasayfa</a></li>
+                    <li><a href="listings.html">İlanlar</a></li>
+                    <li><a href="add-listing.html">İlan Ver</a></li>
+                    <li><a href="login.html" class="btn-login">Giriş Yap</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Hayalinizdeki Arabayı Bulun</h1>
+            <p>Binlerce araç ilanı arasından size en uygun olanı seçin</p>
+            
+            <!-- Search Box -->
+            <div class="search-box">
+                <div class="search-filters">
+                    <select id="brandFilter" class="filter-input">
+                        <option value="">Marka Seçin</option>
+                        <option value="bmw">BMW</option>
+                        <option value="mercedes">Mercedes</option>
+                        <option value="audi">Audi</option>
+                        <option value="volkswagen">Volkswagen</option>
+                        <option value="ford">Ford</option>
+                        <option value="renault">Renault</option>
+                        <option value="toyota">Toyota</option>
+                        <option value="honda">Honda</option>
+                    </select>
+                    
+                    <select id="modelFilter" class="filter-input">
+                        <option value="">Model Seçin</option>
+                    </select>
+                    
+                    <select id="yearFilter" class="filter-input">
+                        <option value="">Yıl</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                        <option value="2020">2020</option>
+                        <option value="2019">2019</option>
+                        <option value="2018">2018</option>
+                    </select>
+                    
+                    <input type="number" id="minPrice" class="filter-input" placeholder="Min Fiyat">
+                    <input type="number" id="maxPrice" class="filter-input" placeholder="Max Fiyat">
+                    
+                    <button class="btn-search" onclick="searchCars()">Ara</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="listings-section">
+        <div class="container">
+            <h2>Öne Çıkan İlanlar</h2>
+            <div class="listings-grid" id="listingsGrid">
+                <!-- Listings will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 ArabaMarket. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
